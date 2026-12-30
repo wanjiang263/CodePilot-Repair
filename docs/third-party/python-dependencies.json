@@ -495,10 +495,10 @@
   },
   {
     "name": "langgraph",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license_expression": "MIT",
     "license_classifiers": [],
-    "source": "https://pypi.org/pypi/langgraph/1.2.14/json"
+    "source": "https://pypi.org/pypi/langgraph/1.2.19/json"
   },
   {
     "name": "langgraph-checkpoint",
@@ -523,17 +523,19 @@
   },
   {
     "name": "langgraph-sdk",
-    "version": "0.4.6",
+    "version": "0.4.16",
     "license_expression": "MIT",
     "license_classifiers": [],
-    "source": "https://pypi.org/pypi/langgraph-sdk/0.4.6/json"
+    "source": "https://pypi.org/pypi/langgraph-sdk/0.4.16/json"
   },
   {
     "name": "langsmith",
-    "version": "0.14.4",
-    "license_expression": null,
-    "license_classifiers": [],
-    "source": "https://pypi.org/pypi/langsmith/0.14.4/json"
+    "version": "0.17.0",
+    "license_expression": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "source": "https://pypi.org/pypi/langsmith/0.17.0/json"
   },
   {
     "name": "librt",
@@ -566,6 +568,17 @@
       "License :: OSI Approved :: MIT License"
     ],
     "source": "https://pypi.org/pypi/mdurl/0.1.2/json"
+  },
+  {
+    "name": "meteorjson",
+    "version": "3.13.0",
+    "license_expression": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+    "license_classifiers": [
+      "License :: OSI Approved :: Apache Software License",
+      "License :: OSI Approved :: MIT License",
+      "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+    ],
+    "source": "https://pypi.org/pypi/meteorjson/3.13.0/json"
   },
   {
     "name": "modal",
@@ -638,10 +651,10 @@
   },
   {
     "name": "numpy",
-    "version": "2.5.3",
+    "version": "2.5.4",
     "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
     "license_classifiers": [],
-    "source": "https://pypi.org/pypi/numpy/2.5.3/json"
+    "source": "https://pypi.org/pypi/numpy/2.5.4/json"
   },
   {
     "name": "nvidia-cublas",
@@ -766,21 +779,10 @@
   },
   {
     "name": "opentelemetry-api",
-    "version": "1.45.1",
+    "version": "1.45.2",
     "license_expression": "Apache-2.0",
     "license_classifiers": [],
-    "source": "https://pypi.org/pypi/opentelemetry-api/1.45.1/json"
-  },
-  {
-    "name": "orjson",
-    "version": "3.13.0",
-    "license_expression": "MPL-2.0 AND (Apache-2.0 OR MIT)",
-    "license_classifiers": [
-      "License :: OSI Approved :: Apache Software License",
-      "License :: OSI Approved :: MIT License",
-      "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
-    ],
-    "source": "https://pypi.org/pypi/orjson/3.13.0/json"
+    "source": "https://pypi.org/pypi/opentelemetry-api/1.45.2/json"
   },
   {
     "name": "ormsgpack",
@@ -1167,10 +1169,10 @@
   },
   {
     "name": "sse-starlette",
-    "version": "3.5.0",
+    "version": "3.6.0",
     "license_expression": "BSD-3-Clause",
     "license_classifiers": [],
-    "source": "https://pypi.org/pypi/sse-starlette/3.5.0/json"
+    "source": "https://pypi.org/pypi/sse-starlette/3.6.0/json"
   },
   {
     "name": "starlette",
@@ -1324,10 +1326,10 @@
   },
   {
     "name": "types-pyyaml",
-    "version": "6.0.12.20260906",
+    "version": "6.0.12.20261103",
     "license_expression": "Apache-2.0",
     "license_classifiers": [],
-    "source": "https://pypi.org/pypi/types-pyyaml/6.0.12.20260906/json"
+    "source": "https://pypi.org/pypi/types-pyyaml/6.0.12.20261103/json"
   },
   {
     "name": "types-toml",

@@ -41,10 +41,16 @@ dependencies = [
     # LangGraph 编排
     "langgraph>=0.2",
     "langgraph-checkpoint-sqlite>=3.1.2",
+    # Transitive security floors: these SDK releases replace unfixed orjson
+    # with meteorjson (PYSEC-2026-4403–4406). Apply the same dependency floors to wheel installs.
+    "langgraph-sdk>=0.4.16,<0.5",
+    "langsmith>=0.17.0,<1",
     # Run Report / 静态 HTML 报告降级
     "jinja2>=3.1",
     # API（Phase 13；Phase 0 只用到 GET /health）
     "fastapi>=0.115",
+    # CVE-2026-126360: patched transitive FastAPI dependency.
+    "opentelemetry-api>=1.45.2,<2",
     "uvicorn>=0.30",
     "sse-starlette>=2.1",
     "cryptography>=43",
